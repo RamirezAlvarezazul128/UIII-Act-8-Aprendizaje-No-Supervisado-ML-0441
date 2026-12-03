@@ -1,0 +1,13 @@
+Poliza_ID,Edad_Conductor,Siniestros_3_Anos,Perfil_Riesgo
+POL-001,19,3,Alto Riesgo
+POL-002,21,4,Juvenil
+POL-003,20,3,Alto Riesgo
+POL-004,22,2,Juvenil
+POL-005,45,0,Conductor Seguro
+POL-006,50,0,Bajo Riesgo
+POL-007,48,0,Conductor Seguro
+POL-008,52,0,Bajo Riesgo
+POL-009,32,1,Estándar
+POL-010,35,1,Moderado
+POL-011,30,1,Estándar
+POL-012,34,1,Moderado
