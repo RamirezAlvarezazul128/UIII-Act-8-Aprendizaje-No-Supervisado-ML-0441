@@ -9,7 +9,7 @@
 ![alt text](image-1.png)
 
 ## SISTEMA DE RECOMENDACIÓN DE PÓLIZAS ACTIVO 
-![alt text](image-4.png)
+![alt text](image-6.png)
 
 ## Segmentacion de asegurados de automoviles
 ![alt text](image-3.png)
